@@ -87,17 +87,6 @@ img { display: block; max-width: 100%; height: auto; }
   filter: drop-shadow(0 24px 48px rgba(30,105,255,.45)) drop-shadow(0 0 26px rgba(80,160,255,.28));
 }
 
-.logo__ref {
-  width: 100%;
-  margin-top: -2.5%;
-  transform: scaleY(-1);
-  opacity: .10;
-  filter: blur(3px) saturate(.9);
-  -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,.75), transparent 58%);
-  mask-image: linear-gradient(to bottom, rgba(0,0,0,.75), transparent 58%);
-}
-
-
 .lede {
   margin: 26px auto 0;
   max-width: 30ch;
@@ -149,8 +138,8 @@ img { display: block; max-width: 100%; height: auto; }
   border-top: 1px solid var(--line-soft);
   border-bottom: 1px solid var(--line-soft);
   overflow: hidden;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent);
 }
 
 .ticker__track {
