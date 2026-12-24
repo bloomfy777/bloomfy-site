@@ -3,68 +3,141 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>BLOOM — rapper and producer in Cairo</title>
+<title>BLOOMFY — rapper and producer in Cairo</title>
 <meta name="description" content="Bloom, rapper and producer in Cairo. Egyptian Arabic and English over 808s and warm keys, with the voice kept close to the mic.">
-<meta name="theme-color" content="#0b0b0c">
+<meta name="theme-color" content="#05070f">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bloomfy.space/">
-<meta property="og:title" content="BLOOM">
+<meta property="og:title" content="BLOOMFY">
 <meta property="og:description" content="Rapper and producer in Cairo. Egyptian Arabic and English over 808s and warm keys.">
-<meta property="og:image" content="https://bloomfy.space/hero.jpg">
+<meta property="og:image" content="https://bloomfy.space/wordmark.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" as="image" href="hero.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="wrap">
 
-  <p class="place">Cairo, EG</p>
+<div class="bg" aria-hidden="true">
+  <div class="bg__glow"></div>
+  <svg class="bg__lines" viewBox="0 0 1200 1600" preserveAspectRatio="xMidYMin slice">
+    <g fill="none" stroke="rgba(120,185,255,.13)" stroke-width="1">
+      <ellipse cx="600" cy="120" rx="240" ry="240"/>
+      <ellipse cx="600" cy="120" rx="360" ry="360"/>
+      <ellipse cx="600" cy="120" rx="480" ry="480"/>
+      <ellipse cx="600" cy="120" rx="600" ry="600"/>
+      <ellipse cx="600" cy="120" rx="720" ry="720"/>
+      <ellipse cx="600" cy="120" rx="840" ry="840"/>
+      <ellipse cx="600" cy="120" rx="960" ry="960"/>
+      <ellipse cx="600" cy="120" rx="1080" ry="1080"/>
+    </g>
+    <g stroke="rgba(120,185,255,.07)" stroke-width="1">
+      <line x1="80" y1="0" x2="80" y2="1600"/>
+      <line x1="1120" y1="0" x2="1120" y2="1600"/>
+    </g>
+  </svg>
+  <div class="bg__grain"></div>
+</div>
 
-  <header class="hero">
-    <img class="hero__img" src="hero.jpg" alt="A vintage microphone lit from one side in a dark room." width="1122" height="1402" fetchpriority="high" decoding="async">
-    <h1>BLOOM</h1>
+<main class="page">
+
+  <header class="top">
+    <span class="mark">BLOOMFY</span>
+    <span class="place">CAIRO · EG</span>
   </header>
 
-  <p class="lede">Rapper and producer in Cairo. Egyptian Arabic and English over 808s and warm keys, with the voice kept close to the mic.</p>
+  <section class="hero">
+    <p class="eyebrow">Rapper &amp; producer</p>
+    <h1 class="logo">
+      <img class="logo__img" src="wordmark.png" alt="BLOOMFY" width="1883" height="339" fetchpriority="high" decoding="async">
+      <img class="logo__ref" src="wordmark.png" alt="" aria-hidden="true" decoding="async">
+    </h1>
+    <p class="lede">Egyptian Arabic and English over 808s and warm keys, with the voice kept close to the mic.</p>
+    <div class="actions">
+      <a class="btn btn--primary" href="#single">The single</a>
+      <a class="btn" href="mailto:hello@bloomfy.space">Book a session</a>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>808s</span><i>·</i><span>warm keys</span><i>·</i><span>Egyptian Arabic</span><i>·</i><span>English</span><i>·</i><span>recorded in Cairo</span><i>·</i>
+      <span>808s</span><i>·</i><span>warm keys</span><i>·</i><span>Egyptian Arabic</span><i>·</i><span>English</span><i>·</i><span>recorded in Cairo</span><i>·</i>
+    </div>
+  </div>
 
   <section class="block" id="single">
     <h2><span>01</span> The single</h2>
-    <figure class="single">
-      <img src="cover-single.jpg" alt="The single cover: a dark field of smoke." width="1000" height="1000" decoding="async">
-      <figcaption>BLOOM <i>/</i> UNTITLED</figcaption>
-    </figure>
-    <dl class="facts">
-      <div><dt>Title</dt><dd>Untitled</dd></div>
-      <div><dt>Language</dt><dd>Egyptian Arabic and English</dd></div>
-      <div><dt>Status</dt><dd>Not out yet</dd></div>
-      <div><dt>Audio</dt><dd>Not on the page yet</dd></div>
-    </dl>
+    <div class="card">
+      <div class="art" role="img" aria-label="Cover placeholder: a dark field of smoke.">
+        <div class="art__smoke"></div>
+        <span class="art__cap">BLOOM <i>/</i> UNTITLED</span>
+      </div>
+      <dl class="facts">
+        <div><dt>Title</dt><dd>Untitled</dd></div>
+        <div><dt>Language</dt><dd>Egyptian Arabic and English</dd></div>
+        <div><dt>Status</dt><dd><em>Not out yet</em></dd></div>
+        <div><dt>Audio</dt><dd>Not on the page yet</dd></div>
+      </dl>
+    </div>
   </section>
 
-  <section class="block" id="covers">
+  <section class="block" id="artwork">
     <h2><span>02</span> Artwork</h2>
     <p class="note">Three directions for the first single.</p>
     <ul class="covers">
       <li>
-        <img src="cover-smoke.jpg" alt="Cover option: smoke drifting over black." width="900" height="900" decoding="async">
-        <p><b>Smoke</b> White smoke over black. Nothing else.</p>
+        <div class="sw sw--smoke"></div>
+        <p><b>Smoke</b>White smoke over black. Nothing else.</p>
       </li>
       <li>
-        <img src="cover-crack.jpg" alt="Cover option: a crack of amber light in a black surface." width="900" height="900" decoding="async">
-        <p><b>Crack</b> One line of amber light in concrete.</p>
+        <div class="sw sw--crack"></div>
+        <p><b>Crack</b>One line of light in concrete.</p>
       </li>
       <li>
-        <img src="cover-cairo.jpg" alt="Cover option: the Cairo skyline at night, mostly dark." width="900" height="900" decoding="async">
-        <p><b>Cairo, 3 a.m.</b> The city with the lights almost off.</p>
+        <div class="sw sw--cairo">
+          <svg class="sw__sky" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="hz" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="rgba(47,123,255,0)"/>
+              <stop offset="1" stop-color="rgba(47,123,255,.55)"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="196" width="400" height="104" fill="url(#hz)" opacity=".55"/>
+          <g fill="#03060d">
+            <rect x="6" y="196" width="26" height="104"/>
+            <rect x="38" y="212" width="18" height="88"/>
+            <rect x="62" y="180" width="30" height="120"/>
+            <rect x="98" y="206" width="22" height="94"/>
+            <rect x="126" y="188" width="16" height="112"/>
+            <rect x="148" y="218" width="34" height="82"/>
+            <rect x="188" y="168" width="22" height="132"/>
+            <rect x="216" y="200" width="28" height="100"/>
+            <rect x="250" y="186" width="18" height="114"/>
+            <rect x="274" y="214" width="30" height="86"/>
+            <rect x="310" y="176" width="24" height="124"/>
+            <rect x="340" y="204" width="20" height="96"/>
+            <rect x="366" y="192" width="28" height="108"/>
+          </g>
+          <g fill="rgba(150,205,255,.55)">
+            <rect x="70" y="196" width="3" height="3"/><rect x="78" y="210" width="3" height="3"/>
+            <rect x="194" y="184" width="3" height="3"/><rect x="202" y="202" width="3" height="3"/>
+            <rect x="318" y="192" width="3" height="3"/><rect x="332" y="212" width="3" height="3"/>
+            <rect x="372" y="206" width="3" height="3"/><rect x="44" y="228" width="3" height="3"/>
+            <rect x="256" y="200" width="3" height="3"/><rect x="154" y="232" width="3" height="3"/>
+          </g>
+        </svg>
+        </div>
+        <p><b>Cairo, 3 a.m.</b>The city with the lights almost off.</p>
       </li>
     </ul>
   </section>
 
   <section class="block" id="contact">
     <h2><span>03</span> Contact</h2>
-    <p class="mail"><a href="mailto:hello@bloomfy.space">hello@bloomfy.space</a></p>
+    <a class="mail" href="mailto:hello@bloomfy.space">hello@bloomfy.space</a>
     <p class="note">Instagram and TikTok aren't up yet. Email is the way in.</p>
   </section>
 
@@ -72,6 +145,6 @@
     <p>© 2026 Bloom · bloomfy.space</p>
   </footer>
 
-</div>
+</main>
 </body>
 </html>
