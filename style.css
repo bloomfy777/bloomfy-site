@@ -234,7 +234,7 @@ h2 span { color: var(--violet); opacity: .9; }
   content: "";
   position: absolute; inset: 0;
   background: url("smoke.png") center / cover no-repeat;
-  mix-blend-mode: screen; opacity: .8; filter: contrast(1.1) saturate(.55) hue-rotate(-18deg);
+  mix-blend-mode: screen; opacity: .82; filter: contrast(1.1) saturate(1.05);
 }
 
 .sw--crack { background: linear-gradient(180deg, #140e1e, #0a070e); }
